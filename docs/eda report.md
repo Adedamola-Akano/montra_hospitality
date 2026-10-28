@@ -1,6 +1,6 @@
 # Exploratory Data Analysis Report
 **Project:** Guest Experience Analytics & Sentiment Intelligence (Montra Hospitality Intel)
-**Prepared by:** [Your name]
+**Prepared by:** Adedamola Akano
 **Date:** October 2026
 **Source notebooks:** `data_cleaning.ipynb` (collection and profiling), `eda.ipynb`, `cleaning.ipynb`
 
